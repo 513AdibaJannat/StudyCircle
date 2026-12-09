@@ -1,0 +1,17 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# secrets - NEVER commit these (use server/.env.example as the template)
+.env
+.env.*
+!.env.example
+server/.env
+
+# logs and OS/editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
